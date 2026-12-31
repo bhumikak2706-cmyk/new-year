@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chintuu's 2026 Rewind 🐭</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--ink:#281b35;--muted:#786b83;--pink:#f4b8d7;--lav:#d9c4fa;--purple:#8062a7;--cream:#fff9fc;--line:#eee2f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}button{font:inherit;cursor:pointer}.nav{position:sticky;top:0;z-index:20;background:#fff9fcdf;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:13px max(5vw,20px)}.brand{font-weight:700;letter-spacing:.02em}.brand span{color:#c16b9d}.navlinks{display:flex;gap:20px}.navlinks a{font-size:.85rem;color:var(--muted);text-decoration:none}.navlinks a:hover{color:#b45e93}.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:70px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 20% 15%,#f9d9eb 0,transparent 38%),radial-gradient(ellipse at 80% 75%,#d9cbfa 0,transparent 40%),linear-gradient(145deg,#fff8fc,#f1e9ff)}.hero:before,.hero:after{content:'✦';position:absolute;color:#bd91ce;font-size:30px;animation:float 5s ease-in-out infinite}.hero:before{left:13%;top:20%}.hero:after{right:14%;bottom:20%;animation-delay:1.5s}@keyframes float{50%{transform:translateY(-18px) rotate(20deg)}}.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.7rem;color:#9a6596;font-weight:700}.hero h1{font:800 clamp(3.5rem,10vw,7.7rem)/.95 'Playfair Display',serif;margin:20px 0 12px;color:#392647}.hero h1 em{font-style:normal;color:#c36c9f}.hero p{color:#76677e;font-size:1.05rem;max-width:520px;line-height:1.7;margin:18px auto 28px}.pill{border:0;border-radius:999px;padding:15px 24px;background:#392647;color:white;box-shadow:0 12px 30px #39264730;transition:.25s}.pill:hover{transform:translateY(-3px);background:#704d83}.tiny{font-size:.78rem;color:#9b8ca0;margin-top:18px}.section{padding:85px max(7vw,22px);max-width:1200px;margin:auto}.section-head{text-align:center;margin-bottom:38px}.kicker{font-size:.72rem;text-transform:uppercase;letter-spacing:.18em;color:#b36b9b;font-weight:700}.section h2{font:700 clamp(2rem,5vw,3.4rem)/1.1 'Playfair Display',serif;margin:10px 0}.sub{color:var(--muted);max-width:620px;margin:0 auto;line-height:1.7}.wrapped{background:#261b35;color:white;max-width:none;padding-left:max(7vw,22px);padding-right:max(7vw,22px)}.wrapped .sub{color:#c9b9d0}.statgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}.stat{padding:25px 18px;border:1px solid #ffffff20;border-radius:22px;background:linear-gradient(145deg,#ffffff12,#ffffff06);min-height:150px}.stat strong{display:block;font:700 2.5rem 'Playfair Display',serif;color:#f4b8d7}.stat span{font-size:.86rem;color:#e1d5e8}.note{font-size:.75rem;color:#bcaec6;margin-top:18px;text-align:center}.timeline-wrap{display:grid;grid-template-columns:220px 1fr;gap:28px}.months{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:start}.month-btn{border:1px solid var(--line);background:white;border-radius:13px;padding:12px;color:#75667d}.month-btn.active,.month-btn:hover{background:#3b2948;color:white;border-color:#3b2948}.memory-card{background:white;border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:0 18px 45px #51375c0b}.memory-card h3{font:700 2rem 'Playfair Display',serif;margin:5px 0 12px}.memory-card p{color:var(--muted);line-height:1.7}.memory-photo{height:220px;border-radius:18px;background:linear-gradient(135deg,#f6d7e8,#dcd0f7);display:grid;place-items:center;color:#765d81;text-align:center;padding:20px;margin-top:18px;overflow:hidden}.memory-photo img{width:100%;height:100%;object-fit:cover}.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.polaroid{background:white;padding:12px 12px 40px;box-shadow:0 12px 30px #4d31551a;transform:rotate(var(--r));transition:.25s;cursor:pointer}.polaroid:hover{transform:rotate(0) translateY(-7px)}.polaroid .ph{height:190px;background:linear-gradient(135deg,#f5d7e7,#d9cdf6);display:grid;place-items:center;color:#7c6384;text-align:center;padding:10px}.polaroid img{width:100%;height:100%;object-fit:cover}.polaroid p{text-align:center;font-family:'Playfair Display',serif;margin:14px 0 0}.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.award{background:linear-gradient(145deg,#fff,#fff2f8);border:1px solid #f0ddeb;border-radius:22px;padding:24px;text-align:center}.award .emoji{font-size:2.5rem}.award h3{font:700 1.25rem 'Playfair Display',serif;margin:12px 0 7px}.award p{color:var(--muted);font-size:.87rem;line-height:1.5}.finale{max-width:none;text-align:center;background:radial-gradient(ellipse at 50% 0,#61477b,#24182f 65%);color:white;padding:110px 22px}.finale h2{font-size:clamp(2.5rem,7vw,5rem)}.finale .sub{color:#e2d3e9}.letter{max-width:650px;margin:35px auto 0;padding:30px;border:1px solid #ffffff30;border-radius:24px;background:#ffffff0c;line-height:1.9;color:#f3eaf6}.footer{text-align:center;padding:25px;color:#9b8ca0;font-size:.8rem}.lightbox{display:none;position:fixed;inset:0;background:#1b1224eF;z-index:50;align-items:center;justify-content:center;padding:20px}.lightbox.show{display:flex}.lightbox-inner{max-width:650px;width:100%;background:white;border-radius:22px;padding:18px;text-align:center}.lightbox-inner img{width:100%;max-height:65vh;object-fit:contain;border-radius:13px}.close{float:right;border:0;background:#f5eaf2;border-radius:50%;width:35px;height:35px}.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.navlinks{display:none}.section{padding-top:65px;padding-bottom:65px}.statgrid{grid-template-columns:repeat(2,1fr)}.timeline-wrap{grid-template-columns:1fr}.months{grid-template-columns:repeat(4,1fr)}.photo-grid{grid-template-columns:repeat(2,1fr)}.awards{grid-template-columns:repeat(2,1fr)}.polaroid .ph{height:145px}}
+@media(max-width:460px){.months{grid-template-columns:repeat(3,1fr)}.photo-grid{gap:12px}.polaroid{padding:8px 8px 30px}.polaroid .ph{height:125px}.awards{grid-template-columns:1fr 1fr}.award{padding:17px 10px}.award h3{font-size:1rem}}
+
+/* MEMORY CINEMA */
+.cinema{max-width:none;background:radial-gradient(ellipse at 15% 10%,#56365f 0,transparent 38%),linear-gradient(145deg,#21172d,#30203d 60%,#1c1628);color:#fff}
+.cinema .sub{color:#d8c9df}
+.cinema .kicker{color:#efb8dc}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:38px}
+.video-card{border:1px solid #ffffff24;background:#ffffff0b;border-radius:22px;overflow:hidden;cursor:pointer;transition:.25s}
+.video-card:hover{transform:translateY(-6px);background:#ffffff14}
+.video-thumb{height:220px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#704b79,#3b2b50 55%,#b66d9c)}
+.video-thumb:before{content:'✦ 2026 MEMORY ✦';position:absolute;top:17px;left:18px;font-size:.65rem;letter-spacing:.18em;color:#fff9}
+.play{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#392647;font-size:1.5rem;box-shadow:0 8px 28px #0004}
+.video-thumb small{position:absolute;bottom:15px;right:17px;color:#fff9;letter-spacing:.08em}
+.video-info{padding:18px 20px 20px}
+.video-info h3{font:700 1.35rem 'Playfair Display',serif;margin:0 0 7px}
+.video-info p{margin:0;color:#d4c5dc;font-size:.88rem;line-height:1.55}
+.cinema-tip{margin:25px auto 0;text-align:center;color:#cbbbd3;font-size:.8rem;max-width:650px;line-height:1.6}
+.video-player{width:100%;max-height:65vh;background:#100d16;border-radius:14px}
+.video-caption{font:700 1.35rem 'Playfair Display',serif;margin:16px 0 5px}
+@media(max-width:650px){.video-grid{grid-template-columns:1fr}.video-thumb{height:190px}}
+
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap');
+:root{
+  --ink:#35423b;--muted:#718078;--pink:#ffaaa5;--lav:#c9e8d6;
+  --purple:#4f8b72;--cream:#fffdf2;--line:#e9e8d6;
+}
+body{background:#fffdf2;color:#35423b;font-family:'DM Sans',sans-serif}
+.nav{background:#fffdf2ed;border-bottom:2px dashed #e7dfbd}
+.brand{font-family:'Fredoka',sans-serif;font-size:1.08rem;color:#527b64}
+.brand span{color:#ef8e80}
+.navlinks a{color:#69786d}.navlinks a:hover{color:#e47f72}
+.hero{
+ min-height:88vh;
+ background:
+ radial-gradient(circle at 12% 18%,#ffe6a6 0 8%,transparent 8.5%),
+ radial-gradient(circle at 88% 23%,#cdebd7 0 9%,transparent 9.5%),
+ radial-gradient(circle at 80% 82%,#ffd2c8 0 10%,transparent 10.5%),
+ linear-gradient(135deg,#fff8d9 0%,#fff1e8 48%,#e9f7e9 100%);
+}
+.hero:before,.hero:after{content:'✿';color:#ef9b83;font-size:38px}
+.hero:before{left:12%;top:20%}.hero:after{right:13%;bottom:18%;color:#79ad8d}
+.eyebrow,.kicker{color:#df8977}
+.eyebrow{font-weight:800}
+.hero h1{font-family:'Fredoka',sans-serif;color:#46634f;letter-spacing:-.035em}
+.hero h1 em{color:#ed897b}
+.hero p{color:#68766b}
+.pill{background:#5f9878;color:#fffdf2;box-shadow:0 8px 0 #47775d; border-radius:18px;font-weight:800}
+.pill:hover{background:#e98c7d;transform:translateY(-2px);box-shadow:0 10px 0 #c66f63}
+.tiny{color:#8a9583}
+.section h2,.memory-card h3,.award h3,.polaroid p,.video-info h3{font-family:'Fredoka',sans-serif}
+.section{position:relative}
+.wrapped{
+ background:linear-gradient(135deg,#fff0d2,#ffe2d8 52%,#e5f3df);
+ color:#3f5548;
+ border-top:5px solid #f2c96e;border-bottom:5px solid #f2c96e;
+}
+.wrapped .kicker{color:#d77c6b}.wrapped .sub{color:#68776b}
+.stat{background:#fffdf4;border:2px solid #f1d99a;border-radius:24px;box-shadow:0 7px 0 #ead7a8}
+.stat strong{font-family:'Fredoka',sans-serif;color:#e88978}
+.stat span{color:#65766a}.note{color:#788477}
+.month-btn{background:#fff;border:2px solid #d9e8d8;border-radius:15px;color:#617669;font-weight:700}
+.month-btn.active,.month-btn:hover{background:#75a987;color:white;border-color:#75a987}
+.memory-card{background:#fffef8;border:2px dashed #e7c98a;border-radius:28px;box-shadow:0 12px 0 #f5ead0}
+.memory-card h3{color:#52785e}
+.memory-photo{background:linear-gradient(135deg,#ffe4ae,#d9efdb);border:2px solid #fff;border-radius:22px;color:#64836b}
+.cinema{
+ background:
+ radial-gradient(circle at 8% 15%,#5d997a 0 7%,transparent 7.5%),
+ linear-gradient(145deg,#416f5a,#355d51 60%,#294c44);
+ color:#fffdf2;
+ border-top:7px solid #f3ce78;border-bottom:7px solid #f3ce78;
+}
+.cinema .kicker{color:#ffe09a}.cinema .sub{color:#e4f1df}
+.video-card{border:2px solid #ffffff45;background:#ffffff12;border-radius:25px}
+.video-card:hover{background:#ffffff20}
+.video-thumb{background:linear-gradient(135deg,#f2b4a4,#e8c96e 55%,#82b99a)}
+.video-thumb:before{color:#fff; text-shadow:0 1px 4px #526b57}
+.play{color:#47775d;background:#fff9df}
+.video-info h3{color:#fff2c9}
+.video-info p,.cinema-tip{color:#e0eee2}
+#gallery{background:#fff2df!important;border-top:5px dotted #efc96f;border-bottom:5px dotted #efc96f}
+.polaroid{background:#fffef8;border:1px solid #eadfbe;border-radius:7px;box-shadow:0 9px 0 #eadfc5,0 14px 25px #64735b16}
+.polaroid:nth-child(3n+1){background:#fffef8}
+.polaroid .ph{background:linear-gradient(135deg,#fbd6c9,#f8e7a8);border-radius:4px;color:#73816e}
+.polaroid p{color:#57725e}
+.award{background:linear-gradient(145deg,#fffef8,#fff0df);border:2px solid #f1d8a4;border-radius:24px;box-shadow:0 7px 0 #eee0c1}
+.award .emoji{display:inline-grid;place-items:center;width:66px;height:66px;background:#fff0c7;border-radius:50%}
+.award h3{color:#55785e}.award p{color:#788078}
+.finale{
+ background:
+ radial-gradient(circle at 12% 20%,#f5ce74 0 5%,transparent 5.5%),
+ radial-gradient(circle at 88% 72%,#f3a99a 0 7%,transparent 7.5%),
+ linear-gradient(145deg,#4c8064,#355e50 70%,#294b42);
+ color:#fffdf2;border-top:7px solid #f2ce78;
+}
+.finale .kicker{color:#ffe39c}.finale .sub{color:#e7f3e5}
+.letter{background:#fffdf21a;border:2px dashed #f6d98e;color:#fff9e9;border-radius:28px}
+.finale .pill{background:#ffe09a;color:#45664f;box-shadow:0 8px 0 #d7b96d}
+.finale .pill:hover{background:#ffb5a5;box-shadow:0 8px 0 #cf887a}
+.footer{background:#fffdf2;color:#899287}
+.lightbox{background:#263d32eF}
+.lightbox-inner{background:#fffdf2;border:3px solid #f1d28b;border-radius:25px}
+.close{background:#ffe5d9;color:#526b57}
+@media(max-width:760px){
+ .hero{min-height:78vh}
+ .statgrid{gap:12px}
+ .stat{min-height:130px;padding:20px 13px}
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800;900&family=Pacifico&display=swap');
+:root{
+ --ink:#39253d;--muted:#806b83;--line:#f0d5e6;
+ --pink:#ff8fba;--plum:#51304f;--cream:#fff7fb;
+}
+html{scroll-behavior:smooth}
+body{background:#fff7fb;color:#39253d;font-family:'DM Sans',sans-serif}
+.nav{background:#fff7fbea;border-bottom:1px solid #f1c9df;box-shadow:0 5px 25px #713d5b0b}
+.brand{font-family:'Playfair Display',serif;color:#613a5d;letter-spacing:.04em}
+.brand span{color:#e96b9d}
+.navlinks a{color:#77546f}.navlinks a:hover{color:#e96b9d}
+.hero{
+ min-height:91vh;overflow:hidden;position:relative;
+ background:
+ radial-gradient(ellipse at 50% 0%,#fff 0%,#fff0f7 38%,transparent 70%),
+ radial-gradient(circle at 12% 18%,#ffd3e5 0 7%,transparent 7.5%),
+ radial-gradient(circle at 88% 24%,#e4d5ff 0 8%,transparent 8.5%),
+ linear-gradient(145deg,#fce5f0 0%,#fff4f8 45%,#e9e0ff 100%);
+}
+.hero:before{
+ content:'✦  ✧  ♡  ✧  ✦';position:absolute;top:13%;left:50%;
+ transform:translateX(-50%);font-size:clamp(1.1rem,3vw,2rem);
+ letter-spacing:.7em;color:#d77da8;white-space:nowrap;opacity:.85
+}
+.hero:after{
+ content:'A LITTLE DRAMA, A LOT OF MAGIC';position:absolute;bottom:7%;
+ left:50%;transform:translateX(-50%);font-size:.65rem;letter-spacing:.32em;
+ color:#a77b9c;white-space:nowrap
+}
+.eyebrow{color:#bd5e8d;letter-spacing:.22em;font-weight:800}
+.hero h1{font-family:'Playfair Display',serif;color:#51304f;font-weight:900;letter-spacing:-.045em;text-shadow:0 5px 0 #ffffffb8}
+.hero h1 em{color:#e66e9e;text-shadow:2px 3px 0 #fff}
+.hero p{color:#785e79}
+.pill{
+ background:linear-gradient(110deg,#e86e9d,#9b6cc4);color:white;
+ border:1px solid #ffffffa8;border-radius:999px;
+ box-shadow:0 9px 24px #a34c7b38, inset 0 1px #ffffff70;
+ font-weight:800
+}
+.pill:hover{background:linear-gradient(110deg,#a36ac7,#e86e9d);transform:translateY(-3px)}
+.tiny{color:#9b7895}
+.section{position:relative}
+.section h2,.memory-card h3,.award h3,.video-info h3{font-family:'Playfair Display',serif}
+.kicker{color:#c45d91;font-weight:800}
+.section-head h2{color:#573452}
+.sub{color:#826b82}
+.wrapped{
+ background:
+ radial-gradient(circle at 8% 12%,#ffffff18 0 2px,transparent 3px),
+ linear-gradient(135deg,#4a2d50,#71436c 55%,#493052);
+ color:#fff7fb;border-top:5px solid #f4b5d1;border-bottom:5px solid #f4b5d1;
+}
+.wrapped .kicker{color:#ffc3dd}.wrapped h2{color:#fff7fb}
+.wrapped .sub{color:#f1d9e8}
+.stat{
+ background:linear-gradient(145deg,#ffffff1b,#ffffff08);
+ border:1px solid #ffffff40;border-radius:24px;backdrop-filter:blur(5px);
+ box-shadow:0 12px 28px #24142630
+}
+.stat strong{font-family:'Playfair Display',serif;color:#ffb6d2}
+.stat span{color:#f6dfed}.note{color:#e7c8dc}
+.month-btn{
+ background:#fff;border:1px solid #edc9dd;border-radius:999px;
+ color:#815d7c;font-weight:700;transition:.2s
+}
+.month-btn.active,.month-btn:hover{
+ background:linear-gradient(110deg,#e875a5,#a77ac9);
+ color:white;border-color:transparent;box-shadow:0 5px 15px #b85b8d30
+}
+.memory-card{
+ background:linear-gradient(145deg,#fff,#fff6fb);
+ border:1px solid #efcfe1;border-radius:28px;
+ box-shadow:0 18px 45px #6c3c5b12
+}
+.memory-card h3{color:#603b5d}
+.memory-photo{
+ background:linear-gradient(135deg,#ffd9e9,#e8ddff);
+ border:1px solid #f3c9df;border-radius:22px;color:#895f86
+}
+.cinema{
+ max-width:none;color:#fff7fb;
+ background:
+ radial-gradient(ellipse at 50% -10%,#a66a9b 0,transparent 48%),
+ radial-gradient(circle at 12% 78%,#e879a033 0 5%,transparent 5.5%),
+ linear-gradient(145deg,#2d1c36,#4c2b50 55%,#291b36);
+ border-top:6px solid #f2b5d0;border-bottom:6px solid #f2b5d0
+}
+.cinema .kicker{color:#ffc2dc}.cinema h2{color:#fff7fb}
+.cinema .sub{color:#ead4e5}
+.video-card{
+ border:1px solid #ffffff38;background:#ffffff10;border-radius:25px;
+ box-shadow:0 14px 30px #160d1e35
+}
+.video-card:hover{background:#ffffff1b;transform:translateY(-7px)}
+.video-thumb{
+ background:linear-gradient(135deg,#e77da8,#8f67ae 55%,#4b315b);
+}
+.video-thumb:before{color:#fff;text-shadow:0 2px 8px #28162d}
+.play{background:#fff5fb;color:#9a5685;box-shadow:0 8px 30px #1a0e2550}
+.video-info h3{color:#ffd5e7}.video-info p,.cinema-tip{color:#e5cfe2}
+#gallery{
+ background:
+ radial-gradient(circle at 4% 15%,#f6c5dd 0 4px,transparent 5px),
+ radial-gradient(circle at 95% 75%,#d8c4ef 0 5px,transparent 6px),
+ linear-gradient(135deg,#fff0f7,#f4edff)!important;
+ max-width:none;border-top:1px solid #f0d3e4;border-bottom:1px solid #f0d3e4
+}
+.polaroid{
+ background:#fff;border:1px solid #efd4e3;border-radius:5px;
+ box-shadow:0 12px 28px #56304c20,0 2px 5px #56304c0c;
+}
+.polaroid .ph{background:linear-gradient(135deg,#ffd9e9,#e5d9ff);border-radius:2px;color:#885e83}
+.polaroid p{font-family:'Pacifico',cursive;color:#875477;font-size:1rem}
+.award{
+ background:linear-gradient(145deg,#fff,#fff2f8);
+ border:1px solid #efcde0;border-radius:24px;
+ box-shadow:0 10px 26px #6c3c5b0d
+}
+.award .emoji{
+ display:inline-grid;place-items:center;width:68px;height:68px;
+ border-radius:50%;background:linear-gradient(135deg,#ffe0ed,#e8ddff);
+ box-shadow:0 5px 14px #a65c8b20
+}
+.award h3{color:#70446b}.award p{color:#806d80}
+.finale{
+ max-width:none;text-align:center;color:#fff7fb;
+ background:
+ radial-gradient(ellipse at 50% 0%,#9a6595 0,transparent 52%),
+ radial-gradient(circle at 8% 80%,#f08ab522 0 5%,transparent 5.5%),
+ linear-gradient(145deg,#2d1b37,#523052 58%,#281a34);
+ padding:115px 22px;border-top:6px solid #f4b7d2
+}
+.finale h2{color:#fff7fb;text-shadow:0 5px 0 #ffffff12}
+.finale .kicker{color:#ffc3dc}.finale .sub{color:#ecd8e8}
+.letter{
+ background:#ffffff12;border:1px solid #ffffff45;
+ box-shadow:0 18px 45px #160d1d30;
+ color:#fff0f8;border-radius:26px;backdrop-filter:blur(6px)
+}
+.finale .pill{background:linear-gradient(110deg,#ffb4d0,#d8b5f2);color:#54314f;box-shadow:0 9px 24px #160d1d30}
+.finale .pill:hover{background:linear-gradient(110deg,#d8b5f2,#ffb4d0)}
+#wishMessage{color:#ffd4e6!important}
+.footer{background:#fff7fb;color:#9b7b96}
+.lightbox{background:#211426ed}
+.lightbox-inner{background:#fff7fb;border:1px solid #f3c5dc;border-radius:25px;box-shadow:0 25px 70px #0005}
+.close{background:#f8e1ed;color:#70446b}
+@media(max-width:760px){
+ .hero{min-height:80vh}
+ .hero:before{top:10%;letter-spacing:.35em}
+ .hero:after{font-size:.53rem;letter-spacing:.18em}
+ .wrapped{padding-top:70px;padding-bottom:70px}
+}
+
+
+body{overflow-x:hidden}
+.nav{padding:12px max(4vw,18px)}
+.navlinks a{position:relative;padding:7px 0}
+.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:#e66e9e;transition:right .25s}
+.navlinks a:hover:after,.navlinks a.nav-active:after{right:0}
+
+/* Hero: asymmetric movie-poster split */
+.hero{
+ display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.75fr);
+ align-items:center;justify-items:stretch;gap:clamp(28px,6vw,90px);
+ text-align:left;padding:90px max(8vw,28px) 105px;
+ min-height:calc(100vh - 54px)
+}
+.hero>div{max-width:650px;z-index:2}
+.hero .hero-poster{justify-self:center;position:relative;width:min(100%,390px);aspect-ratio: .78;transform:rotate(3deg);z-index:1}
+.hero:before{left:7%;top:12%}
+.hero:after{content:"THE 2026 PREMIERE";left:50%;bottom:22px;letter-spacing:.3em}
+.hero h1{font-size:clamp(3.2rem,7.6vw,7rem);margin:22px 0}
+.hero p{margin:20px 0 28px;max-width:500px}
+.hero .tiny{margin-top:20px}
+.hero-poster{filter:drop-shadow(0 25px 35px #61365c30)}
+.poster-frame{
+ position:absolute;inset:5% 7%;padding:28px 20px;
+ display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+ text-align:center;color:#fff8fc;border:1px solid #ffffff9c;outline:8px solid #ffffff55;
+ background:
+ radial-gradient(circle at 20% 20%,#ffffff2b 0 2px,transparent 3px),
+ radial-gradient(circle at 80% 72%,#ffffff25 0 3px,transparent 4px),
+ linear-gradient(155deg,#a45f91,#57375f 58%,#32213f);
+ box-shadow:inset 0 0 0 8px #ffffff13,inset 0 0 55px #1b102d55
+}
+.poster-frame:before,.poster-frame:after{content:"✦";position:absolute;color:#ffd1e5;font-size:28px}
+.poster-frame:before{top:20%;left:12%}.poster-frame:after{bottom:20%;right:12%}
+.poster-top,.poster-bottom{font-size:.58rem;letter-spacing:.22em;font-weight:800}
+.poster-frame>strong{font:900 clamp(2.3rem,5vw,4.4rem)/.92 'Playfair Display',serif;letter-spacing:-.04em;text-shadow:0 5px 0 #3b214b}
+.poster-frame>strong i{font-style:normal;color:#ffb8d5}
+.poster-stamp{
+ border:1px solid #ffd5e6;border-radius:50%;width:82px;height:82px;
+ display:grid;place-content:center;font-size:.8rem;line-height:1.3;
+ font-weight:800;transform:rotate(-12deg);background:#ffffff17
+}
+.poster-orbit{position:absolute;display:grid;place-items:center;border-radius:50%;background:#fff5fb;color:#a55d91;box-shadow:0 8px 25px #4a24452b}
+.orbit-one{width:65px;height:65px;right:-5%;top:10%;font-size:2rem;animation:orbitFloat 4s ease-in-out infinite}
+.orbit-two{width:48px;height:48px;left:-5%;bottom:13%;font-size:1.5rem;animation:orbitFloat 4s ease-in-out infinite reverse}
+.poster-caption{position:absolute;right:-8%;bottom:3%;font:italic 1rem 'Playfair Display',serif;color:#8b5c82;transform:rotate(-7deg)}
+@keyframes orbitFloat{50%{transform:translateY(-13px) rotate(15deg)}}
+
+/* Wrapped: headline rail + four tilted stat tiles */
+.wrapped{padding-top:78px;padding-bottom:82px}
+.wrapped .section-head{text-align:left;max-width:560px;margin:0 0 30px}
+.wrapped .section-head .sub{margin:0}
+.statgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.stat{min-height:170px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.stat:after{content:"✦";position:absolute;right:13px;top:5px;font-size:2.8rem;color:#ffffff16}
+.stat:nth-child(2){transform:translateY(15px)}
+.stat:nth-child(3){transform:translateY(-8px)}
+.stat:nth-child(4){transform:translateY(10px)}
+.stat strong{font-size:clamp(2rem,4vw,3.2rem)}
+.note{text-align:left;margin-top:32px}
+
+/* Month selector: vertical episode rail on desktop, story panel on right */
+#months{max-width:1120px}
+#months .section-head{text-align:left;margin-bottom:28px}
+#months .section-head .sub{margin:0}
+.chapter-intro{
+ display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+ margin:0 0 18px;padding:0 0 14px;border-bottom:1px solid #edcddd
+}
+.chapter-intro span{font-size:.62rem;letter-spacing:.2em;color:#c45d91;font-weight:800}
+.chapter-intro b{font:700 1.2rem 'Playfair Display',serif;color:#573452}
+.chapter-intro small{color:#977b91}
+.timeline-wrap{grid-template-columns:190px minmax(0,1fr);gap:30px;align-items:stretch}
+.months{display:flex;flex-direction:column;gap:7px;position:relative;padding-left:18px}
+.months:before{content:"";position:absolute;left:5px;top:12px;bottom:12px;width:1px;background:#e8bcd3}
+.month-btn{
+ text-align:left;border-radius:10px 22px 22px 10px;padding:10px 13px;
+ position:relative;background:#fff9fc;border:1px solid #f0d8e6
+}
+.month-btn:before{content:"";position:absolute;left:-17px;top:50%;width:8px;height:8px;border-radius:50%;background:#dca2c1;transform:translateY(-50%)}
+.month-btn.active{padding-left:19px}
+.month-btn.active:before{background:#e66e9e;box-shadow:0 0 0 5px #f8d7e7}
+.memory-card{min-height:390px;padding:clamp(22px,4vw,42px);position:relative;overflow:hidden}
+.memory-card:after{content:"CHAPTER / 2026";position:absolute;right:22px;top:20px;font-size:.58rem;letter-spacing:.2em;color:#d7a2bd}
+.memory-card h3{font-size:clamp(1.7rem,3.5vw,2.7rem);max-width:620px}
+.memory-photo{height:500px}
+
+/* Cinema: filmstrip marquee and staggered poster cards */
+.cinema{padding-top:85px;padding-bottom:90px}
+.cinema>div{max-width:1100px;margin:auto}
+.cinema .section-head{text-align:left;max-width:650px;margin-left:0}
+.cinema .section-head .sub{margin:0}
+.cinema-marquee{
+ display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+ margin:28px 0 8px;padding:13px 17px;
+ border-top:1px dashed #ffffff66;border-bottom:1px dashed #ffffff66;
+ color:#f8d9e9;font-size:.58rem;letter-spacing:.18em
+}
+.cinema-marquee b{font-size:.72rem;color:#fff;letter-spacing:.12em}
+.video-grid{grid-template-columns:1.15fr .85fr;gap:18px}
+.video-card{display:grid;grid-template-columns:1fr;position:relative}
+.video-card:nth-child(1){grid-row:span 2}
+.video-card:nth-child(1) .video-thumb{height:330px}
+.video-card:nth-child(2),.video-card:nth-child(3),.video-card:nth-child(4){display:grid;grid-template-columns: minmax(120px,.85fr) 1fr;align-items:stretch}
+.video-card:nth-child(n+2) .video-thumb{height:100%;min-height:145px}
+.video-card:nth-child(n+2) .video-info{align-self:center;padding:14px}
+.video-thumb{position:relative}
+.video-card:hover .play{transform:scale(1.12);box-shadow:0 0 0 10px #ffffff20,0 8px 28px #0004}
+.play{transition:.25s}
+.video-info h3{font-size:1.2rem}
+
+/* Camera roll: editorial masonry-like collage with varied card heights */
+#gallery{padding-top:90px;padding-bottom:100px}
+#gallery>div{max-width:1100px;margin:auto}
+#gallery .section-head{text-align:right;margin-left:auto;max-width:560px}
+#gallery .section-head .sub{margin-left:auto}
+.gallery-note{
+ display:flex;flex-direction:column;gap:5px;margin:0 0 22px;
+ border-left:4px solid #e66e9e;padding:5px 0 5px 15px
+}
+.gallery-note span{font-size:.58rem;letter-spacing:.2em;color:#b65b8d;font-weight:800}
+.gallery-note b{font:700 1.15rem 'Playfair Display',serif;color:#674261}
+.photo-grid{grid-template-columns:repeat(12,1fr);gap:20px;align-items:start}
+.polaroid{grid-column:span 4;min-width:0}
+.polaroid:nth-child(6n+1){grid-column:span 5;transform:rotate(-2deg)}
+.polaroid:nth-child(6n+2){grid-column:span 3;transform:rotate(2deg);margin-top:35px}
+.polaroid:nth-child(6n+3){grid-column:span 4;transform:rotate(-1deg);margin-top:8px}
+.polaroid:nth-child(6n+4){grid-column:span 3;transform:rotate(2deg);margin-left:12%}
+.polaroid:nth-child(6n+5){grid-column:span 5;transform:rotate(-2deg);margin-top:25px}
+.polaroid:nth-child(6n){grid-column:span 4;transform:rotate(1deg)}
+.polaroid .ph{height:clamp(150px,19vw,235px)}
+.polaroid:hover{z-index:3;transform:rotate(0) scale(1.045) translateY(-8px)}
+
+/* Awards: staggered award-show placards */
+#awards{padding-top:95px;padding-bottom:105px}
+#awards .section-head{text-align:left;max-width:650px}
+#awards .section-head .sub{margin:0}
+.award-ribbon{
+ display:inline-block;margin:0 0 28px;padding:9px 17px;
+ background:#563452;color:#ffe1ed;border-radius:4px 18px 4px 18px;
+ font-size:.58rem;letter-spacing:.18em;font-weight:800;transform:rotate(-2deg)
+}
+.awards{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;align-items:stretch}
+.award{grid-column:span 2;min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform .25s,box-shadow .25s}
+.award:nth-child(2),.award:nth-child(5){transform:translateY(22px)}
+.award:nth-child(4){grid-column:2/span 2}
+.award:nth-child(6){grid-column:4/span 2}
+.award:hover{transform:translateY(-9px) rotate(-1deg);box-shadow:0 18px 35px #6c3c5b20}
+.award:nth-child(2):hover,.award:nth-child(5):hover{transform:translateY(12px) rotate(1deg)}
+.award h3{font-size:1.15rem}
+
+/* Finale: cinematic end-credit panel */
+.finale{padding-top:110px;padding-bottom:100px;overflow:hidden}
+.finale:before{
+ content:"THE FINAL SCENE";display:block;margin:0 auto 25px;
+ font-size:.62rem;letter-spacing:.35em;color:#eabbd5
+}
+.finale h2{font-family:'Playfair Display',serif;max-width:850px;margin:12px auto}
+.letter{position:relative;text-align:left;max-width:720px;padding:38px 42px}
+.letter:before{content:"A NOTE FROM CHIRKUT";position:absolute;top:-11px;left:25px;padding:4px 12px;background:#70466e;color:#ffd7e8;font-size:.55rem;letter-spacing:.18em}
+.end-credits{
+ display:flex;justify-content:center;gap:18px;flex-wrap:wrap;
+ margin:32px auto 0;color:#d9b7d0;font-size:.55rem;letter-spacing:.16em
+}
+.end-credits span+span:before{content:"✦";margin-right:18px;color:#ffb9d5}
+
+/* Interaction polish: animated section entrances, active nav, hover response */
+.reveal{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.month-btn{transition:background .25s,color .25s,transform .25s,box-shadow .25s}
+.month-btn:hover{transform:translateX(4px)}
+.memory-card{transition:box-shadow .3s,transform .3s}
+.memory-card.chapter-change{animation:chapterPop .45s ease}
+@keyframes chapterPop{0%{opacity:.55;transform:translateY(8px) scale(.99)}100%{opacity:1;transform:none}}
+.video-card:focus-visible,.month-btn:focus-visible,.polaroid:focus-visible,.pill:focus-visible{outline:3px solid #f6a9cb;outline-offset:4px}
+@media(max-width:850px){
+ .hero{grid-template-columns:1fr;gap:30px;text-align:center;padding-top:78px}
+ .hero>div{margin:auto}
+ .hero p{margin-left:auto;margin-right:auto}
+ .hero-poster{width:min(65vw,300px);margin:5px auto 20px}
+ .statgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stat:nth-child(n){transform:none}
+ .video-grid{grid-template-columns:1fr 1fr}
+ .video-card:nth-child(1){grid-row:auto;grid-column:span 2}
+ .video-card:nth-child(1) .video-thumb{height:260px}
+ .video-card:nth-child(n+2){display:block}
+ .video-card:nth-child(n+2) .video-thumb{height:155px}
+ .awards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .award:nth-child(n){grid-column:auto;transform:none}
+}
+@media(max-width:600px){
+ .hero{min-height:auto;padding:75px 24px 85px}
+ .hero-poster{width:min(70vw,270px)}
+ .poster-caption{right:-12%;font-size:.8rem}
+ .timeline-wrap{grid-template-columns:1fr}
+ .months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:7px}
+ .months:before,.month-btn:before{display:none}
+ .month-btn{text-align:center;border-radius:12px;padding:10px 5px;font-size:.75rem}
+ .month-btn.active{padding-left:5px}
+ .memory-card{min-height:0}
+ .cinema-marquee{justify-content:center;text-align:center}
+ .video-grid{grid-template-columns:1fr}
+ .video-card:nth-child(1){grid-column:auto}
+ .video-card:nth-child(1) .video-thumb{height:210px}
+ .video-card:nth-child(n+2){display:grid;grid-template-columns:110px 1fr}
+ .video-card:nth-child(n+2) .video-thumb{height:100%;min-height:125px}
+ .video-card:nth-child(n+2) .video-info{padding:12px}
+ .photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .polaroid,.polaroid:nth-child(n){grid-column:span 1;margin:0;transform:rotate(var(--r))}
+ .polaroid .ph{height:145px}
+ .awards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .award{min-height:190px;padding:17px 10px}
+ .award .emoji{width:55px;height:55px;font-size:2rem}
+ .letter{padding:30px 22px}
+ .end-credits{gap:10px}
+ .end-credits span+span:before{margin-right:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+
+/* === NEW PALETTE: MIDNIGHT TEAL · APRICOT · BUTTERCREAM · PERIWINKLE === */
+:root{
+ --ink:#203c43;--muted:#687d80;--line:#d8e5e2;
+ --pink:#f2a17e;--plum:#214b50;--cream:#fff9e9;
+}
+body{background:#fff9e9;color:#203c43}
+.nav{background:#fff9e9ed;border-bottom:1px solid #d6e5df;box-shadow:0 5px 25px #244d4b0b}
+.brand{color:#28585a}.brand span{color:#e98f70}
+.navlinks a{color:#587579}.navlinks a:hover{color:#df896c}
+.navlinks a:after{background:#e98f70}
+.hero{
+ background:
+ radial-gradient(ellipse at 50% 0%,#fffdf4 0%,#fff2df 38%,transparent 70%),
+ radial-gradient(circle at 12% 18%,#f8d2b9 0 7%,transparent 7.5%),
+ radial-gradient(circle at 88% 24%,#d7dff6 0 8%,transparent 8.5%),
+ linear-gradient(145deg,#fff0d9 0%,#fff9e9 45%,#dcece6 100%);
+}
+.hero:before{color:#d98c70}
+.hero:after{color:#648486}
+.eyebrow,.kicker{color:#c9785e}
+.hero h1{color:#214b50;text-shadow:0 5px 0 #ffffffb8}
+.hero h1 em{color:#e58c6c;text-shadow:2px 3px 0 #fff}
+.hero p{color:#607579}
+.hero:after{color:#688486}
+.pill{
+ background:linear-gradient(110deg,#e98e6d,#668f91);color:#fffdf4;
+ box-shadow:0 9px 24px #477b7838,inset 0 1px #ffffff70
+}
+.pill:hover{background:linear-gradient(110deg,#668f91,#e98e6d)}
+.tiny{color:#81918a}
+.poster-frame{
+ color:#fff9e9;
+ background:
+ radial-gradient(circle at 20% 20%,#ffffff2b 0 2px,transparent 3px),
+ radial-gradient(circle at 80% 72%,#ffffff25 0 3px,transparent 4px),
+ linear-gradient(155deg,#648f8c,#28575b 58%,#203b46);
+ box-shadow:inset 0 0 0 8px #ffffff13,inset 0 0 55px #102c3555
+}
+.poster-frame:before,.poster-frame:after{color:#ffcfaa}
+.poster-frame>strong{text-shadow:0 5px 0 #183c42}
+.poster-frame>strong i{color:#ffc19d}
+.poster-stamp{border-color:#ffcfaa}
+.poster-orbit{background:#fff9e9;color:#477d7b;box-shadow:0 8px 25px #244b482b}
+.poster-caption{color:#527a78}
+.wrapped{
+ background:
+ radial-gradient(circle at 8% 12%,#ffffff18 0 2px,transparent 3px),
+ linear-gradient(135deg,#21474d,#356d6b 55%,#263f50);
+ color:#fff9e9;border-color:#f2bd91
+}
+.wrapped .kicker{color:#ffd0aa}.wrapped h2{color:#fff9e9}
+.wrapped .sub{color:#d9e9df}
+.stat{
+ background:linear-gradient(145deg,#ffffff1b,#ffffff08);
+ border-color:#ffffff40;box-shadow:0 12px 28px #172f3230
+}
+.stat strong{color:#ffc19e}
+.stat span{color:#e3eee5}.note{color:#c8ded7}
+.month-btn{border-color:#d4e4dc;color:#547579;background:#fffdf5}
+.month-btn.active,.month-btn:hover{
+ background:linear-gradient(110deg,#e98e6d,#648f8c);
+ box-shadow:0 5px 15px #477b7830
+}
+.chapter-intro{border-color:#d9e6df}
+.chapter-intro span{color:#c9785e}
+.chapter-intro b{color:#28575b}
+.chapter-intro small{color:#788b86}
+.memory-card{
+ background:linear-gradient(145deg,#fffdf5,#f3f8ef);
+ border-color:#d3e3d9;box-shadow:0 18px 45px #315b5112
+}
+.memory-card h3{color:#28575b}
+.memory-card:after{color:#b58b70}
+.memory-photo{
+ background:linear-gradient(135deg,#f8d9bd,#dcebe1);
+ border-color:#e6e8d6;color:#64847b
+}
+.cinema{
+ color:#fff9e9;border-color:#f2bd91;
+ background:
+ radial-gradient(ellipse at 50% -10%,#668f8c 0,transparent 48%),
+ radial-gradient(circle at 12% 78%,#e98e6d33 0 5%,transparent 5.5%),
+ linear-gradient(145deg,#19373e,#28565a 55%,#1d3540)
+}
+.cinema .kicker{color:#ffd0aa}.cinema h2{color:#fff9e9}
+.cinema .sub{color:#d9e9df}
+.cinema-marquee{border-color:#ffffff66;color:#ffcfaa}
+.cinema-marquee b{color:#fff9e9}
+.video-card{border-color:#ffffff38;background:#ffffff10;box-shadow:0 14px 30px #10282c35}
+.video-card:hover{background:#ffffff1b}
+.video-thumb{background:linear-gradient(135deg,#e99a78,#7e9f9a 55%,#334e62)}
+.video-thumb:before{color:#fff9e9}
+.play{background:#fff9e9;color:#477b78}
+.video-info h3{color:#ffd4b6}
+.video-info p,.cinema-tip{color:#d9e9df}
+#gallery{
+ background:
+ radial-gradient(circle at 4% 15%,#f5c6a9 0 4px,transparent 5px),
+ radial-gradient(circle at 95% 75%,#cbd5f0 0 5px,transparent 6px),
+ linear-gradient(135deg,#fff1df,#edf3e9)!important;
+ border-color:#d9e6df
+}
+#gallery .section-head h2{color:#28575b}
+.gallery-note{border-color:#e98e6d}
+.gallery-note span{color:#bd735b}
+.gallery-note b{color:#315d5b}
+.polaroid{border-color:#e6dfc8;box-shadow:0 12px 28px #31564a20,0 2px 5px #31564a0c}
+/* Camera Roll – image fitting only */
+.polaroid .ph {
+    height: 190px;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f0e9;
+}
+
+.polaroid .ph img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+.polaroid p{color:#477b78}
+.award{background:linear-gradient(145deg,#fffdf5,#f0f6ed);border-color:#d9e5d8;box-shadow:0 10px 26px #31564a0d}
+.award .emoji{background:linear-gradient(135deg,#ffe0c5,#dce9e6);box-shadow:0 5px 14px #477b7820}
+.award h3{color:#315d5b}.award p{color:#71817c}
+.award-ribbon{background:#28575b;color:#ffe0c5}
+.finale{
+ color:#fff9e9;border-color:#f2bd91;
+ background:
+ radial-gradient(ellipse at 50% 0%,#668f8c 0,transparent 52%),
+ radial-gradient(circle at 8% 80%,#f2a17e22 0 5%,transparent 5.5%),
+ linear-gradient(145deg,#1d3740,#28565a 58%,#1a303b)
+}
+.finale h2{color:#fff9e9}
+.finale .kicker{color:#ffd0aa}.finale .sub{color:#d9e9df}
+.finale:before{color:#f3c9ad}
+.letter{
+ background:#ffffff12;border-color:#ffffff45;
+ box-shadow:0 18px 45px #10282c30;color:#fff2e5
+}
+.letter:before{background:#356d6b;color:#ffe0c5}
+.end-credits{color:#c6dfd8}
+.end-credits span+span:before{color:#ffc19e}
+.finale .pill{
+ background:linear-gradient(110deg,#ffc19e,#d4def3);
+ color:#28575b;box-shadow:0 9px 24px #10282c30
+}
+.finale .pill:hover{background:linear-gradient(110deg,#d4def3,#ffc19e)}
+#wishMessage{color:#ffdbc2!important}
+.footer{background:#fff9e9;color:#81918a}
+.lightbox{background:#142b30ed}
+.lightbox-inner{background:#fff9e9;border-color:#e9b995}
+.close{background:#f8e2d4;color:#315d5b}
+@media(max-width:600px){
+ .hero{background:linear-gradient(145deg,#fff0d9,#fff9e9 45%,#dcece6)}
+}
+
+/* ==================================
+   CHINTUU AWARDS - FIXED GRID LAYOUT
+================================== */
+
+#awards {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 7vw 110px;
+}
+
+#awards .section-head {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+#awards .award-ribbon {
+    display: table;
+    margin: 0 auto 38px;
+    transform: none;
+}
+
+/* Balanced 3-column award layout */
+#awards .awards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Individual award cards */
+#awards .award {
+    grid-column: auto !important;
+    width: 100%;
+    min-width: 0;
+    min-height: 245px;
+    padding: 28px 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    border-radius: 25px;
+
+    transform: none !important;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* Emoji styling */
+#awards .award .emoji {
+    flex-shrink: 0;
+    width: 68px;
+    height: 68px;
+    display: grid;
+    place-items: center;
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+/* Award title */
+#awards .award h3 {
+    font-size: 1.2rem;
+    line-height: 1.35;
+    margin: 10px 0;
+}
+
+/* Award description */
+#awards .award p {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    max-width: 260px;
+    margin: 0 auto;
+}
+
+/* Hover animation */
+#awards .award:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 18px 35px #31564a20;
+    border-color: #e99a78;
+}
+
+/* Tablet: 2 columns */
+@media (max-width: 850px) {
+    #awards .awards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    #awards .award {
+        min-height: 230px;
+        padding: 24px 17px;
+    }
+
+    #awards .award:last-child {
+        grid-column: 1 / -1 !important;
+        width: calc(50% - 9px);
+        justify-self: center;
+    }
+}
+
+/* Mobile: 1 column */
+@media (max-width: 520px) {
+    #awards {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    #awards .awards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #awards .award,
+    #awards .award:last-child {
+        grid-column: auto !important;
+        width: 100%;
+        min-height: 210px;
+        padding: 25px 20px;
+    }
+}
+.memory-photo {
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    border-radius: 18px;
+    background-size: contain !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+/* December landscape photo fix */
+.memory-photo.december-photo {
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.memory-photo.december-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain !important;
+    object-position: center;
+    display: block;
+}
+.video-thumb {
+    position: relative;
+    overflow: hidden;
+}
+
+.video-thumb img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.video-thumb .play,
+.video-thumb small {
+    position: absolute;
+    z-index: 2;
+}
+
+.video-thumb .play {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.video-thumb small {
+    bottom: 15px;
+    right: 15px;
+}
+
+/* Memory Cinema thumbnail sizing */
+.video-thumb {
+    position: relative !important;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    min-height: 0 !important;
+    overflow: hidden !important;
+    display: block !important;
+    isolation: isolate;
+}
+
+.video-thumb > img {
+    position: absolute !important;
+    inset: 0;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    z-index: 0;
+}
+
+.video-thumb::before {
+    z-index: 1;
+    pointer-events: none;
+}
+
+.video-thumb .play,
+.video-thumb small {
+    z-index: 2;
+}
+
+@media (max-width: 650px) {
+    .video-thumb {
+        aspect-ratio: 16 / 9;
+        height: auto !important;
+    }
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="brand">✦ <span>CHINTUU'S</span> REWIND</div><div class="navlinks"><a href="#wrapped">Wrapped</a><a href="#months">12 Months</a><a href="#cinema">Memory Cinema</a><a href="#gallery">Camera Roll</a><a href="#awards">Awards</a><a href="#finale">2027</a></div></nav>
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">Little Moments, Big Memories</div>
+    <h1>CHINTUU'S<br><em>2026 REWIND</em></h1>
+    <p>365 days of being YOU.
+The madness, the laughter, the drama, the little wins and all those random moments that made this year so wonderfully Chintu-coded!</p>
+    <button class="pill" onclick="document.querySelector('#wrapped').scrollIntoView({behavior:'smooth'})">↶ Rewind my year</button>
+    <div class="tiny">A special little look back before we say hello to 2027 ✨</div>
+  </div>
+  <aside class="hero-poster" aria-label="A little preview of Chintuu's 2026">
+    <div class="poster-spark">✦ ✧ ✦</div>
+    <div class="poster-frame">
+      <span class="poster-top">ONE YEAR · ONE ICON</span>
+      <strong>THE<br>CHINTUU<br><i>PICTURE</i></strong>
+      <span class="poster-stamp">2026<br>REWIND</span>
+      <span class="poster-bottom">A YEAR FULL OF PLOT TWISTS ♡</span>
+    </div>
+    <span class="poster-orbit orbit-one">♡</span>
+    <span class="poster-orbit orbit-two">✧</span>
+    <span class="poster-caption">starring: Chintuu, obviously</span>
+  </aside>
+</header>
+
+<section class="section wrapped reveal" id="wrapped">
+  <div class="section-head"><div class="kicker">The year, in a nutshell</div><h2>Chintuu Wrapped 2026 ✨</h2><p class="sub">A few little highlights from 2026.</p></div>
+  <div class="statgrid">
+    <div class="stat"><strong>12</strong><span>Months of being iconic</span></div>
+    <div class="stat"><strong>∞</strong><span>Reasons to smile & fight</span></div>
+    <div class="stat"><strong>100%</strong><span>Pure Chintu Madness</span></div>
+    <div class="stat"><strong>2026</strong><span>A year to remember</span></div>
+  </div>
+</section>
+
+<section class="section reveal" id="months">
+  <div class="section-head"><div class="kicker">Chapter by chapter</div><h2>12 months of Chintuu 🌷</h2></div>
+  <div class="chapter-intro"><span>✦ THE YEAR IS YOURS ✦</span><b>Choose your episode</b><small>Tap a month to unlock its little story.</small></div>
+  <div class="timeline-wrap">
+    <div class="months" id="monthButtons"></div>
+    <article class="memory-card" aria-live="polite">
+      <div class="kicker" id="monthKicker">CHAPTER 01</div><h3 id="monthTitle">January — The Story Began ✨</h3>
+      <p id="monthText">2026 started with pretty smiles, little moments and the beginning of another year full of memories. Little did we know what Chintu-level madness was waiting ahead!</p>
+      <div class="memory-photo" id="monthPhoto"><img src='photos/jan.jpeg'></div>
+    </article>
+  </div>
+</section>
+
+
+<section class="section cinema reveal" id="cinema">
+  <div style="max-width:1100px;margin:auto">
+    <div class="section-head">
+      <div class="kicker">SPECIAL SCREENING · 2026</div>
+      <h2>The Memory Cinema 🎬</h2>
+      <p class="sub">Some moments deserve more than a photograph. Press play and let the memories roll.</p>
+    </div>
+    <div class="cinema-marquee"><span>NOW SHOWING</span><b>THE BEST OF CHINTUU · 2026</b><span>✦ LIMITED MEMORY SCREENING ✦</span></div>
+    <div class="video-grid" id="videoGrid"></div>
+  </div>
+</section>
+
+<section class="section reveal" id="gallery" style="background:#f8eff8;max-width:none">
+  <div style="max-width:1100px;margin:auto">
+    <div class="section-head"><div class="kicker">Little snapshots, big feelings</div><h2>The Camera Roll 📷</h2><p class="sub">A few frames from a year that deserves its own highlight reel.</p></div>
+    <div class="gallery-note"><span>THE UNOFFICIAL EVIDENCE</span><b>Proof that 2026 had its moments.</b></div>
+    <div class="photo-grid" id="photoGrid"></div>
+  </div>
+</section>
+
+<section class="section reveal" id="awards">
+  <div class="section-head"><div class="kicker">And the award goes to...</div><h2>The Chintuu Awards 🏆</h2><p class="sub">Completely unofficial. Extremely well deserved.</p></div>
+  <div class="award-ribbon">THE ACADEMY OF CHINTUU · EST. FOREVER</div>
+  <div class="awards">
+    <div class="award"><div class="emoji">🎭</div><h3>Drama Queen</h3><p>For proving that even the smallest situation deserves a full Bollywood-level performance.</p></div>
+    <div class="award"><div class="emoji">🫯</div><h3>Zagdalu of the Year</h3><p>For never missing an opportunity to argue, fight.</p></div>
+    <div class="award"><div class="emoji">🕵️</div><h3>Mastermind of Random Kaands</h3><p>For creating chaos out of absolutely nothing and somehow making it everyone's favourite memory.</p></div>
+    <div class="award"><div class="emoji">💗</div><h3>Pure Soul</h3><p>For having a heart so genuine that even her little gestures mean a whole lot.</p></div>
+    <div class="award"><div class="emoji">😥</div><h3>Overthinker Award</h3><p>For thinking a lot.</p></div>
+    <div class="award"><div class="emoji">🦋</div><h3>World's Softest Heart</h3><p>For being all mischief on the outside but an absolute sweetheart on the inside. That's my Chintuu!</p></div>
+  <div class="award"><div class="emoji">😵‍💫</div><h3>CEO of Pagalpanti</h3><p>For bringing unlimited craziness, zero logic and 100% entertainment wherever she goes. 😂</p></div>
+  </div>
+</section>
+
+<section class="section finale reveal" id="finale">
+  <div class="kicker" style="color:#edb9df">THE NEXT CHAPTER BEGINS</div>
+  <h2>Hello, 2027! 🎆</h2>
+  <p class="sub">We can't replay every day, but we can carry the best little moments into whatever comes next.</p>
+  <div class="letter">
+    
+<strong>Dear Chintuuuu, 🐭🌎🦋</strong><br><br>
+
+Soooo, another year gone! And kya hi saal tha yaarrr! 😂
+From your endless drama and random kaands to silly baatein,
+unnecessary arguments, hasi-mazaak and all those pagal moments...
+2026 was definitely something!<br><br>
+
+Honestly, tu kabhi kabhi itna drama karti hai na ki Bollywood bhi
+sharma jaaye! 😭😂 But then there's that soft-hearted, caring and
+sweetest version of you that makes you so special.
+Ek hi piece hai tu, seriously!<br><br>
+
+And honestly, you're one of the reasons that brings happiness
+into my life. Teri random baatein, pagalpanti and chhoti-chhoti
+harkatein kabhi kabhi bina kisi reason ke bhi mood achha kar deti hain. ❤️<br><br>
+
+Ab 2027 mein I just want you to be super happy, achieve all the
+things you've been dreaming about, get lots of beautiful surprises
+and never stop smiling. Jo bhi chahti hai na, hopefully sab kuch
+mile tujhe! And haan, thoda kam overthinking karna madam...
+pata hai dikhati nhi lekin tu sochti bahot hai<br><br>
+
+Thank you for making this year a little more crazy, a little more
+fun and a whole lot more memorable. Bas aise hi rehna —
+mastikhor, bhandkhor, drama queen and the sweetest Chintu ever!<br><br>
+
+Aur sun, 2027 mein bhi naye kaands karne hain, naye memories
+banane hain aur mereko pareshan karna bilkul band nahi karna. 😂<br><br>
+
+<strong>Happyyyy New Yearrr, Chintuuuu! ❤️</strong><br><br>
+
+Lots of good wishes, unlimited patience and thoda sa dimaag kharab hone ke saath...<br><br>
+
+Forever your Chirkut 🫶
+
+  <div class="end-credits"><span>DIRECTED BY: CHIRKUT</span><span>STARRING: CHINTUU</span><span>COMING SOON: 2027</span></div>
+  <button class="pill" style="margin-top:28px;background:#f2b9d9;color:#35233e" onclick="celebrate()">Make a little wish ✨</button>
+  <p id="wishMessage" style="min-height:24px;color:#f4cbe4"></p>
+</section>
+<footer class="footer">Made with a little nostalgia and lots of love · Chirkut ❤️</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)"><div class="lightbox-inner"><button class="close" onclick="closeLightbox(event)">✕</button><div id="lightboxContent"></div></div></div>
+<script>
+
+const months = [
+  [
+    'January — The Story Began ✨',
+    '2026 started with pretty smiles, little moments and the beginning of another year full of memories. Little did we know what Chintu-level madness was waiting ahead!',
+    '01',
+    'photos/jan.jpeg'
+  ],
+  [
+    'February — Filter Wali Nautanki 🐻',
+    'Funny filters, weird expressions and endless hasi-mazaak! February gave us another reminder that normal rehna was never Chintu’s thing. 😂',
+    '02',
+    'photos/feb.jpeg'
+  ],
+  [
+    'March — Bakbak Never Took a Break 📱',
+    'Random conversations, silly baatein and those little moments that made ordinary days special. Chintu ki bakbak ka koi season break nahi tha!',
+    '03',
+    'photos/mar.jpeg'
+  ],
+  [
+    'April — Desi Diva Diaries ❤️',
+    'Traditional vibes, beautiful smiles and full-on desi elegance! Madam ne apne diva era mein entry maar hi di thi.',
+    '04',
+    'photos/apr.jpeg'
+  ],
+  [
+    'May — Candidly Chintu 🌷',
+    'Some of the sweetest memories happened without planning, posing or any special reason. Just Chintu being Chintu!',
+    '05',
+    'photos/may.jpeg'
+  ],
+  [
+    'June — Two Faces, One Beautiful Memory 🖤',
+    'A little black and white, but a memory full of warmth. Some pictures became special without even trying!',
+    '06',
+    'photos/june.jpeg'
+  ],
+  [
+    'July — Lights, Camera, Chintu! 🎬',
+    'There were poses to capture, smiles to save and moments that deserved their own little movie scene. Full heroine vibes!',
+    '07',
+    'photos/july.jpeg'
+  ],
+  [
+    'August — The Certified Pagli Era 🤡',
+    'The expressions were priceless, the craziness was unlimited and the normal behaviour was still missing. Classic Chintu!',
+    '08',
+    'photos/aug.jpeg'
+  ],
+  [
+    'September — A Little Black & White Magic 🦋',
+    'A simple frame, a lovely moment and a little reminder that not every beautiful memory needed colours.',
+    '09',
+    'photos/sept.jpeg'
+  ],
+  [
+    'October — Main Character Unlocked 👑',
+    'The look was stunning, the confidence was on point and madam definitely knew how to steal the spotlight!',
+    '10',
+    'photos/oct.jpeg'
+  ],
+  [
+    'November — Sweetness with a Side of Drama 🎀',
+    'Looking all innocent and adorable, while secretly carrying unlimited nautanki. That was our Chintu!',
+    '11',
+    'photos/nov.jpeg'
+  ],
+  [
+    'December — What a Chapter! 💗',
+    'And just like that, 12 months of laughter, madness, little memories and countless Chintu moments came to an end. 2026, you were quite a ride!',
+    '12',
+    'photos/dec.jpeg'
+  ]
+];
+
+
+const monthButtons=document.getElementById('monthButtons');
+months.forEach((m,i)=>{
+  const b=document.createElement('button');
+  b.className='month-btn'+(i===0?' active':'');
+  b.textContent=m[0].split(' — ')[0];
+  b.onclick=()=>selectMonth(i);
+  monthButtons.appendChild(b);
+});
+
+function selectMonth(i){
+  document.querySelectorAll('.month-btn').forEach((b,n)=>b.classList.toggle('active',i===n));
+  const m=months[i];
+  document.getElementById('monthKicker').textContent='CHAPTER '+m[2];
+  document.getElementById('monthTitle').textContent=m[0];
+  document.getElementById('monthText').textContent=m[1];
+  const photo = document.getElementById('monthPhoto');
+  photo.classList.toggle('december-photo', i === 11);
+  photo.innerHTML = '';
+  const img=document.createElement('img');
+  img.src=m[3];
+  img.alt=m[0]+' memory';
+  img.onerror=()=>{photo.innerHTML='📸<br>Add a '+m[0].split(' — ')[0]+' photo<br><small>Save it as '+m[3]+'</small>'};
+  photo.appendChild(img);
+}
+
+// Camera Roll: replace these file paths and captions with your photos.
+const photos=[
+ ['Together = Double Trouble','photos/6.jpeg'],
+ ['Certified Pagli Moment','photos/2.jpeg'],
+ ['Too Cute to Handle','photos/3.jpeg'],
+ ['A Little Filmy, A Lot Iconic','photos/7.jpeg'],
+ ['No Context, Just Chintu','photos/4.jpeg'],
+ ['Cute Face, Full Nautanki','photos/nov.jpeg']
+];
+const grid=document.getElementById('photoGrid');
+photos.forEach((p,i)=>{
+  const card=document.createElement('div');
+  card.className='polaroid';
+  card.style.setProperty('--r',[-2,2,-1,2,-2,1][i]+'deg');
+  const ph=document.createElement('div');
+  ph.className='ph';
+  const img=document.createElement('img');
+  img.src=p[1]; img.alt=p[0];
+  img.onerror=()=>{ph.innerHTML='📷<br><small>Add photo '+(i+1)+'</small>'};
+  ph.appendChild(img);
+  card.appendChild(ph);
+  const caption=document.createElement('p'); caption.textContent=p[0]; card.appendChild(caption);
+  card.onclick=()=>openPhoto(i);
+  grid.appendChild(card);
+});
+
+function openPhoto(i){
+  const p=photos[i];
+  document.getElementById('lightboxContent').innerHTML='';
+  const img=document.createElement('img');
+  img.src=p[1]; img.alt=p[0];
+  img.onerror=()=>{img.remove();const fallback=document.createElement('p');fallback.textContent='Add your photo at '+p[1];document.getElementById('lightboxContent').appendChild(fallback)};
+  document.getElementById('lightboxContent').appendChild(img);
+  const caption=document.createElement('h3');caption.textContent=p[0];
+  document.getElementById('lightboxContent').appendChild(caption);
+  document.getElementById('lightbox').classList.add('show');
+}
+
+// MEMORY CINEMA: put the matching MP4 files inside the videos folder.
+const videos=[
+  {title: 'Movie Time with Chintuu 🍿',
+    caption: 'One movie, endless reactions and Chintuu completely lost in her movie-time world. Because watching a movie is an experience, and madam makes sure it is a whole event! 😂',
+    file: 'photos/1v.mp4',    thumbnail: 'photos/1s.png',
+    tag: 'THE MOVIE NIGHT EDIT'},
+  {title: 'Break Time with Chintuu 🍟',
+    caption: 'A little food, a little relaxation and Chintuu enjoying her own little moment.',
+    file: 'photos/2v.mp4',    thumbnail: 'photos/2s.png',
+    tag: 'LITTLE JOY MOMENTS'},
+  {title:'Madam in Her Professor Era',caption:'From cute nautanki to classroom confidence! A little glimpse of Chintuu taking charge and owning her moment.',file: 'photos/3v.mp4',
+        thumbnail: 'photos/3s.png',tag: 'THE HIGHLIGHT REEL'},
+  {    title: 'When Emotions Took Over 🥹',
+    caption: 'Behind all the laughter, drama and pagalpanti, there were little moments when the heart had its own story to tell. A softer side of Chintuu captured in a memory.',
+    file: 'photos/4v.mp4',    thumbnail: 'photos/4s.png',
+    tag: 'THE SOFTER SIDE'
+}
+];
+const videoGrid=document.getElementById('videoGrid');
+videos.forEach((v,i)=>{
+  const card=document.createElement('article');
+  card.className='video-card';
+ card.innerHTML = `
+    <div class="video-thumb">
+
+        <img src="${v.thumbnail}" alt="${v.title}">
+
+        <div class="play" aria-hidden="true">▶</div>
+
+        <small>${v.tag}</small>
+
+    </div>
+
+    <div class="video-info">
+        <h3>${v.title}</h3>
+        <p>${v.caption}</p>
+    </div>
+`;
+  card.setAttribute('role','button');
+  card.setAttribute('tabindex','0');
+  card.setAttribute('aria-label','Play '+v.title);
+  card.onclick=()=>openVideo(i);
+  card.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openVideo(i)}};
+  videoGrid.appendChild(card);
+});
+
+function openVideo(i){
+  const v=videos[i];
+  const content=document.getElementById('lightboxContent');
+  content.innerHTML='';
+  const player=document.createElement('video');
+  player.className='video-player';
+  player.controls=true;
+  player.playsInline=true;
+  player.preload='metadata';
+  player.src=v.file;
+  player.setAttribute('aria-label',v.title);
+  content.appendChild(player);
+  const title=document.createElement('div');title.className='video-caption';title.textContent=v.title;content.appendChild(title);
+  const note=document.createElement('p');note.style.color='#786b83';content.appendChild(note);
+  document.getElementById('lightbox').classList.add('show');
+}
+
+function closeLightbox(e){
+  if(e.target.id==='lightbox'||e.target.className==='close'){
+    const player=document.querySelector('#lightboxContent video');
+    if(player){player.pause();player.removeAttribute('src');player.load();}
+    document.getElementById('lightbox').classList.remove('show');
+  }
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const lb=document.getElementById('lightbox');if(lb.classList.contains('show')){const player=lb.querySelector('video');if(player){player.pause();player.removeAttribute('src');player.load();}lb.classList.remove('show');}}});
+
+function celebrate(){
+  document.getElementById('wishMessage').textContent='✨ May your 2027 be full of beautiful surprises, Chintuu! ✨';
+  for(let i=0;i<28;i++){
+    const s=document.createElement('span');s.textContent=['✦','♥','✧','✨'][i%4];
+    s.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:${Math.random()*100}vh;font-size:${14+Math.random()*20}px;z-index:60;pointer-events:none;animation:float 1.8s ease-out forwards`;
+    document.body.appendChild(s);setTimeout(()=>s.remove(),1900);
+  }
+}
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// Tiny interaction details for the premiere-style layout.
+document.querySelectorAll('.navlinks a').forEach(link=>{
+  link.addEventListener('click',()=>{
+    document.querySelectorAll('.navlinks a').forEach(a=>a.classList.remove('nav-active'));
+    link.classList.add('nav-active');
+  });
+});
+const chapterCard=document.querySelector('.memory-card');
+const originalSelectMonth=selectMonth;
+selectMonth=function(i){
+  originalSelectMonth(i);
+  if(chapterCard){
+    chapterCard.classList.remove('chapter-change');
+    void chapterCard.offsetWidth;
+    chapterCard.classList.add('chapter-change');
+  }
+};
+document.querySelectorAll('.polaroid').forEach(card=>{
+  card.setAttribute('tabindex','0');
+  card.setAttribute('role','button');
+  card.addEventListener('keydown',e=>{
+    if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click();}
+  });
+});
+
+</script>
+</body>
+</html>
